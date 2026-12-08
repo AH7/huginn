@@ -64,9 +64,9 @@ gem 'wunderground', '~> 1.2.0'
 gem 'forecast_io', '~> 2.0.0'
 gem 'rturk', '~> 2.12.1'
 
-gem 'twitter', '~> 5.8.0'
+gem 'twitter', '~> 5.9.0'
 gem 'twitter-stream', github: 'cantino/twitter-stream', branch: 'master'
-gem 'em-http-request', '~> 1.1.2'
+gem 'em-http-request', '~> 1.1.3'
 gem 'weibo_2', '~> 0.1.4'
 gem 'hipchat', '~> 1.1.0'
 gem 'xmpp4r',  '~> 0.5.6'
@@ -89,7 +89,7 @@ group :development, :test do
   gem 'shoulda-matchers'
   gem 'rr'
   gem 'delorean'
-  gem 'webmock', require: false
+  gem 'webmock', '>= 1.18.0', require: false
   gem 'coveralls', require: false
 end
 
